@@ -3,13 +3,15 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 
 const inter = Inter({
-  variable: "--font-sans",
+  variable: "--font-inter",
   subsets: ["latin"],
+  display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "Cody Dynamics",
-  description: "AI-powered Revenue Cycle Automation Platform designed for enterprise healthcare.",
+  title: "Cody Dynamics | AI-powered Revenue Cycle Automation",
+  description:
+    "Transform healthcare operations with AI-powered revenue cycle automation. Medical coding, prior authorization, analytics, and more.",
 };
 
 export default function RootLayout({
@@ -18,8 +20,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${inter.variable} h-full antialiased`}>
-      <body className="min-h-full flex flex-col">{children}</body>
+    <html lang="en" className={inter.variable}>
+      <body className="min-h-screen font-sans">{children}</body>
     </html>
   );
 }
